@@ -1,3 +1,3 @@
 Welcome to the groupProject wiki!
 
-[Feature List](./MVP Feature List)
+[Feature List](https://github.com/Jguevara1208/groupProject/wiki/MVP-Feature-List)
