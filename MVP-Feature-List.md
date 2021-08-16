@@ -10,12 +10,14 @@ Groovium, a medium clone, is a website for users to share and read articles and 
 
 2. Stories.
 - Logged-in users can post stories.
-- Logged-in users can edit and delete their own stories
+- Logged-in users can delete their own stories
+- Logged-in users can edit their own stories
 - All users can read stories
 
 3. Commenting on stories-
 - Logged in users can post comments on stories.
-- Logged in users can edit and delete their own comments.
+- Logged in users can edit their own comments.
+- Logged in users can delete their own comments.
 - All users can view comments on stories.
 
 4. Following/Followers and Feed-
