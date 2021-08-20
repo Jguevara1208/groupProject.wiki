@@ -17,5 +17,4 @@ List of all of the client-side routes available within Groovium
 - [Client Side Routes](./client-side-routes)
 
 A list of all of the methods associated with Groovium's API endpoints
-
-[API endpoints](./api-endpoints)
+- [API endpoints](./api-endpoints)
