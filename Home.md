@@ -5,3 +5,5 @@ Welcome to the groupProject wiki!
 [User Stories](./user-stories)
 
 [Database Schema](./database-schema)
+
+[Client Side Routes](./client-side-routes)
