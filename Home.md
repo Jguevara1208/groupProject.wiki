@@ -1,4 +1,4 @@
-Welcome to the groupProject wiki!
+Welcome to the Groovium wiki!
 
 [Feature List](./MVP-Feature-List)
 
