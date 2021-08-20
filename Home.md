@@ -7,3 +7,5 @@ Welcome to the groupProject wiki!
 [Database Schema](./database-schema)
 
 [Client Side Routes](./client-side-routes)
+
+[API endpoints](./api-endpoints)
